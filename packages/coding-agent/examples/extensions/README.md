@@ -101,6 +101,7 @@ For isolation setup and limitations, see [Run Pi in an isolated environment](../
 | Extension | Description |
 |-----------|-------------|
 | `mac-system-theme.ts` | Syncs pi theme with macOS dark/light mode |
+| `spap/` | Mirrors agent sessions to a SPAP server with incremental turns, span metadata, events, and a `spap_turn` tool |
 
 ### Resources
 
